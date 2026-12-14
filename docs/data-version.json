@@ -1,10 +1,10 @@
 {
   "source": "https://github.com/IAEA-NDS/exfor_master",
-  "commit": "ab24739936c2f8dc95e3d27516546735b2e4edb2",
-  "data_date": "2026-12-03",
-  "built": "2026-12-07",
+  "commit": "61688028e39d695c060c99b57e44b8e8cf5c86d3",
+  "data_date": "2026-12-12",
+  "built": "2026-12-14",
   "builder": "build_nuclide_chart.py 1.0",
   "nuclides": 553,
-  "data_sets": 53136,
-  "entries": 10231
+  "data_sets": 53158,
+  "entries": 10236
 }
